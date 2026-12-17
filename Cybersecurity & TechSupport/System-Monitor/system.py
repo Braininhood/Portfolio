@@ -403,4 +403,11 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+
+    if "--gui" in sys.argv:
+        from gui import main as run_gui
+
+        run_gui()
+    else:
+        main()

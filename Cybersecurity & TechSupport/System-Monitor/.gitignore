@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+.installed.cfg
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# PyInstaller output. Rebuild with the commands in the README.
+build/
+dist/
+
+# Copy of the Windows program for a USB stick or shared drive.
+# It is large and only runs on Windows, so it stays on this PC.
+stick/
+
+# Installer and dump leftovers
+*.manifest
+*.dmp
+
+# Test and type-check caches
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
